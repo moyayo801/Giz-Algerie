@@ -1,0 +1,23 @@
+span{
+        font-family: Arial, Helvetica, sans-serif;
+        
+}
+a {
+    text-decoration: none;
+}
+a {
+    color: #c30f08;
+    display: inline;
+    cursor: pointer;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a {
+    background-color: transparent;
+}
+.language{
+    cursor: pointer;
+    color: rgb(194, 0, 0);
+    font-weight: 500;
+}
+

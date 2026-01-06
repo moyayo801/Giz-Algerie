@@ -21,7 +21,7 @@ The National Consultancy Database (NCD) is a centralized platform built to facil
 * **Database:** MySQL / PostgreSQL
 * **Tools:** Git, GitHub, Postman (for API testing )
 
-## 📸 System Snapshots
+##  System Snapshots
 The system includes specialized modules for:
 1. **Consultant Management:** Overview of all experts with status updates.
 2. **Competency Level Management:** Defining and maintaining professional fields.
